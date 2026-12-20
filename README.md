@@ -1,5 +1,4 @@
-<img width="2056" height="765" alt="jdomingu19's banner" src="https://github.com/user-attachments/assets/eb7081d5-b2eb-4af6-9811-2258397bd47d" />
-
+<img width="2056" height="765" alt="jdomingu19_banner_2026" src="https://github.com/user-attachments/assets/00d32e69-e32c-4fcd-80db-f5d37f0b4f40" />
 
 [![Linktr.ee](https://img.shields.io/badge/linktree-1C2024?style=for-the-badge&logo=linktree&logoColor=white&labelColor=101010)](https://linktr.ee/jdomingu19)
 [![GitHub](https://img.shields.io/badge/github-1C2024?style=for-the-badge&logo=github&logoColor=white&labelColor=101010)](https://github.com/jdomingu19)
